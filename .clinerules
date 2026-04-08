@@ -1,0 +1,6 @@
+File Modification Rules,
+Surgical Edits Only: Do not modify files that are not directly related to the task at hand.,
+Read-Only by Default: Treat all files as read-only unless an edit is strictly required to fulfill the request.,
+No Refactoring: Do not "clean up" or refactor code in files you were not asked to change.,
+Check Before Edit: Before modifying a file, verify if the change is necessary. If a task can be completed by editing one file instead of three, choose the single file.,
+Respect .gitignore: Never suggest changes to files or directories ignored by git.
